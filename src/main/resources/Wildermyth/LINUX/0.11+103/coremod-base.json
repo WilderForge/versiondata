@@ -1,0 +1,19 @@
+{
+	"schema": 3,
+	"parent": "blobs",
+	"algorithm": "SHA-1",
+	"tags": [],
+	"removeTags": [],
+	"ignore": [],
+	"removeIgnore": [],
+	"removals": [],
+	"replacements": {
+		"530ea18c72f528bf4c0eb7a6de61afced135606b": [
+			"wildermyth.jar"
+		],
+		"a40c790847065a177b1484b747c4e16b11658b7e": [
+			"scratchpad.jar"
+		]
+	},
+	"blobs": {}
+}
